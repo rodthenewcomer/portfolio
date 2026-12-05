@@ -46,7 +46,7 @@ export const copy = {
     dataFlow: ["Données et permissions", "Contexte métier utile", "LLM + instructions", "Règles, action et vérification"],
     education: "Formation",
     educationItems: [
-      ["Université Félix Houphouët-Boigny", "Droit · Études universitaires non diplômantes (aucun diplôme obtenu) · 2015"],
+      ["Université Félix Houphouët-Boigny (Cocody)", "Master 2 en droit privé (affaires) · 2015"],
       ["Collège Moderne Robert Léon", "Diplôme de fin d’études secondaires · 2008"]
     ],
     skills: "Technologies et méthodes",
@@ -120,7 +120,7 @@ export const copy = {
     dataFlow: ["Data & permissions", "Relevant business context", "LLM + instructions", "Rules, action & verification"],
     education: "Education",
     educationItems: [
-      ["Université Félix Houphouët-Boigny", "Law · No Degree Completed · 2015"],
+      ["Université Félix Houphouët-Boigny (Cocody)", "Master 2 in Private Law (Business track) · 2015"],
       ["Collège Moderne Robert Léon", "High School Diploma · 2008"]
     ],
     skills: "Technologies and methods",
